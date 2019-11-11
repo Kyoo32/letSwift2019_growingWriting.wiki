@@ -8,8 +8,7 @@
 * 1의 product identity와 가격정보를 서버에서 가져올 수 있습니다.
 * 3의 완료응답을 서버에 전송하고, 서버는 앱스토어에 영수증 유효성 검사를 진행합니다. 이 후부터 콘텐츠가 표시될 수 있습니다. 
 
-![image](https://user-images.githubusercontent.com/7741862/68568541-3264cf00-049f-11ea-938d-c0fee9f1c399.png)
-/![image2](https://user-images.githubusercontent.com/7741862/68568568-43154500-049f-11ea-9f1a-e2f478ac3619.png)/(사진 출처 : 참고 c)
+![image](https://user-images.githubusercontent.com/7741862/68568541-3264cf00-049f-11ea-938d-c0fee9f1c399.png)/![image2](https://user-images.githubusercontent.com/7741862/68568568-43154500-049f-11ea-9f1a-e2f478ac3619.png)/(사진 출처 : 참고 c)
 
 서비스에 클라이언트만 있는 경우 / 서비스가 클라이언트서버 구조인 경우
 
